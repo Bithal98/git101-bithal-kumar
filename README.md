@@ -40,4 +40,4 @@ This is my first GitHub remote practice.
 
 ## Chapter 6 Practice
 
-This change was made in the feature/ch06-readme-practice branch before creating a pull request.
+This change was made in the feature/ch06-readme-practice branch before creating a pull request..
