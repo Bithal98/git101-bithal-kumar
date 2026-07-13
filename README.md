@@ -36,3 +36,8 @@ Use only synthetic data. Do not commit real client data, passwords, API keys, cl
 ## Chapter 5 Practice
 
 This is my first GitHub remote practice.
+
+
+## Chapter 6 Practice
+
+This change was made in the feature/ch06-readme-practice branch before creating a pull request..
