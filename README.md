@@ -36,3 +36,12 @@ Use only synthetic data. Do not commit real client data, passwords, API keys, cl
 ## Chapter 5 Practice
 
 This is my first GitHub remote practice.
+
+
+
+
+## Git101 Capstone
+This repository tells that Git workflow, repository hygiene, and GitHub Actions for data engineering projects.
+
+
+
