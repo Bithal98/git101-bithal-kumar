@@ -36,3 +36,13 @@ Use only synthetic data. Do not commit real client data, passwords, API keys, cl
 ## Chapter 5 Practice
 
 This is my first GitHub remote practice.
+
+
+## Chapter 7 Practice
+
+This is my Chapter 7 recovery practice.
+
+
+## Chapter 9 Practice
+
+Completed GitHub Actions practice on July 16, 2026.
